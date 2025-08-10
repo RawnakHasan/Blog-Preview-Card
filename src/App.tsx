@@ -17,7 +17,7 @@ const App = () => {
           <div className="description space-y-4">
             <Button text="learning" />
             <p className="text-[14px] font-medium">Published 10 Aug 2025</p>
-            <h1 className="font-extrabold text-2xl text-gray-950">
+            <h1 className="font-extrabold text-2xl text-gray-950 hover:text-primary hover:cursor-pointer transition">
               HTML & CSS foundations
             </h1>
             <p className="text-gray-500 text-[14px] font-medium">
